@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" role="img" aria-labelledby="title desc">
+  <title id="title">简历工作流 · Resume Workflow Skills</title>
+  <desc id="desc">把项目记录写成简历：同一批模拟样本，处理时间从 15 分钟缩短到 6 分钟。六步为选材、量化、改写、整合、面试、排版。</desc>
+  <rect width="1200" height="326" rx="18" fill="#112f2e"/>
+  <g font-family="Inter,Arial,PingFang SC,Microsoft YaHei,sans-serif" fill="#faf7eb">
+    <text x="52" y="60" fill="#a5e0cb" font-size="22" font-weight="bold" letter-spacing="3">RESUME WORKFLOW SKILLS</text>
+    <text x="46" y="158" font-size="82" font-weight="bold" letter-spacing="2">简历工作流</text>
+    <text x="53" y="214" font-size="30" fill="#c3d5c9">从一条项目记录，到一页简历</text>
+    <g transform="translate(622 33)">
+      <path d="M0 0H480L526 46V198H0Z" fill="#faf7eb"/>
+      <path d="M480 0V46H526" fill="#c3d5c9"/>
+      <g fill="#112f2e">
+        <text x="31" y="49" font-size="23" font-weight="bold">模拟样本  /  处理耗时</text>
+        <path d="M32 70H492" stroke="#93aba2" stroke-dasharray="5 5"/>
+        <text x="29" y="145" font-size="64" font-weight="bold">15<tspan font-size="26"> 分钟</tspan></text>
+        <path d="M188 123h66l-17-17m17 17-17 17" fill="none" stroke="#112f2e" stroke-width="4"/>
+        <path d="M287 119h152v32H287Z" fill="#f7c56d"/>
+        <text x="293" y="145" font-size="64" font-weight="bold">6<tspan font-size="26"> 分钟</tspan></text>
+        <path d="M294 168q70-10 144-4" stroke="#112f2e" stroke-width="3" fill="none"/>
+      </g>
+    </g>
+    <path d="M52 257H1148" stroke="#527368"/>
+    <g font-size="28" font-weight="bold"><text x="52" y="302"><tspan fill="#f7c56d" font-size="22">01 / </tspan>选材</text><text x="242" y="302"><tspan fill="#f7c56d" font-size="22">02 / </tspan>量化</text><text x="432" y="302"><tspan fill="#f7c56d" font-size="22">03 / </tspan>改写</text><text x="622" y="302"><tspan fill="#f7c56d" font-size="22">04 / </tspan>整合</text><text x="812" y="302"><tspan fill="#f7c56d" font-size="22">05 / </tspan>面试</text><text x="1002" y="302"><tspan fill="#f7c56d" font-size="22">06 / </tspan>排版</text></g>
+  </g>
+</svg>
